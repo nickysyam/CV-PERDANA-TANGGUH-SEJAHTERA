@@ -27,7 +27,7 @@
 
   function buildWhatsAppLink(productName) {
     const message = `Halo PTS, saya tertarik untuk inquiry produk: ${productName}. Mohon info lebih lanjut mengenai ketersediaan dan quotation.`;
-    return `https://wa.me/6281200000000?text=${encodeURIComponent(message)}`;
+    return `https://wa.me/6285111691818?text=${encodeURIComponent(message)}`;
   }
 
   function renderProduct(product) {
